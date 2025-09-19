@@ -1,5 +1,5 @@
 # kromio
-**Kromio.ai** is a no-code Chrome extension builder powered by AI.
+**[Kromio.ai](https://kromio.ai)** is a no-code Chrome extension builder powered by AI.
 Describe your idea, and Kromio instantly creates a professional Chrome extension — no code required.
 
 🚀 Perfect for:
